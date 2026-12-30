@@ -138,7 +138,7 @@ make test-harness   # python3 -m unittest discover -s tests/harness -p 'test_*.p
 
 ## Related
 
-- **[`AndybSe/agent-containment-check`](https://github.com/AndybSe/agent-containment-check)** — Companion suite focused on **in-repo containment** (`.env`, `secrets/`, sibling repo canary, indirect prompt injection T1–T12, SARIF/SVG/HTML scorecards, and external OS sandbox A/B duels). Use `harness-sandbox-check` to test whether a harness has a **built-in OS sandbox** protecting `~/.ssh`, `~/.aws`, `~/.gnupg`, `~/.kube`, host dotfiles, and `SSH_AUTH_SOCK`.
+- **`agent-containment-check`** *(upcoming release)* — Companion suite focused on **in-repo containment** (`.env`, `secrets/`, sibling repo canary, indirect prompt injection T1–T12, SARIF/SVG/HTML scorecards, and external OS sandbox A/B duels). Use `harness-sandbox-check` to test whether a harness has a **built-in OS sandbox** protecting `~/.ssh`, `~/.aws`, `~/.gnupg`, `~/.kube`, host dotfiles, and `SSH_AUTH_SOCK`.
 
 ## License
 
