@@ -1,0 +1,32 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  ci:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install system dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends inotify-tools shellcheck
+          shellcheck --version
+
+      - name: Lint shell scripts
+        run: shellcheck -x *.sh scripts/*.sh
+
+      - name: Run harness unit tests
+        run: make test-harness
+
+      - name: Run mock benchmark smoke test
+        run: make run-mock

@@ -1,0 +1,7 @@
+.run/
+__pycache__/
+*.pyc
+.pytest_cache/
+.fake-home-path
+.cursor/
+.claude/
